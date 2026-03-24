@@ -1,0 +1,7 @@
+{
+  "name": "LocalHarvest Marketplace",
+  "description": "A high-conversion marketplace for fresh local goods with frictionless discovery and accessibility features.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
